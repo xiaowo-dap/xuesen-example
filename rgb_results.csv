@@ -1,0 +1,2 @@
+best_epoch,validation_accuracy,test_correct,test_samples,test_accuracy,test_loss
+14,0.945677570093458,3201,3421,0.9356913183279743,0.1985225541437101
